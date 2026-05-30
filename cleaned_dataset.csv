@@ -1,0 +1,5 @@
+Transaction_ID,Customer_Age,Purchase_Date,Product_Category,Price,Price_Tier
+T001,25.0,2023-01-15,Electronics,250.0,High
+T002,27.5,2023-01-16,Clothing,45.5,Low
+T003,30.0,2023-01-17,Electronics,899.99,High
+T005,45.0,2023-01-18,Home,120.0,Low
